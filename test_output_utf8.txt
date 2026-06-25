@@ -1,0 +1,267 @@
+﻿
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW CUSTOMER PORTFOLIO
+==================================================
+Enter Customer ID (e.g., CUST1001): 
+==================================================
+                CUSTOMER PORTFOLIO                
+==================================================
+Customer ID:  CUST1001
+Name:         Alice Smith
+Contact Info: alice@example.com
+Total Accounts: 2
+--------------------------------------------------
+List of Accounts:
+Account No.    Type               Balance ($)
+  ------------------------------------------------
+  ACC50001       Savings              1000.00
+  ACC50002       Checking              500.00
+==================================================
+
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW ACCOUNT DETAILS
+==================================================
+Enter Account Number (e.g., ACC50001): 
+--------------------------------------------------
+                 ACCOUNT DETAILS                  
+--------------------------------------------------
+Account Number: ACC50001
+Customer ID:    CUST1001
+Account Type:   Savings
+Current Balance: $1000.00
+--------------------------------------------------
+
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW TRANSACTION HISTORY
+==================================================
+Enter Account Number (e.g., ACC50001): ===============================================================================
+                         TRANSACTION HISTORY FOR ACC50001
+===============================================================================
+Tx ID       Timestamp             Type             Amount ($)    Balance ($)
+-------------------------------------------------------------------------------
+TX90001     2026-06-25 05:27:30   Deposit             1000.00        1000.00  (Ref: Initial Deposit)
+===============================================================================
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  DEPOSIT FUNDS
+==================================================
+Enter Account Number (e.g., ACC50001): Enter Deposit Amount ($): Success! Deposit processed successfully.
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW ACCOUNT DETAILS
+==================================================
+Enter Account Number (e.g., ACC50001): 
+--------------------------------------------------
+                 ACCOUNT DETAILS                  
+--------------------------------------------------
+Account Number: ACC50001
+Customer ID:    CUST1001
+Account Type:   Savings
+Current Balance: $1250.50
+--------------------------------------------------
+
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  WITHDRAW FUNDS
+==================================================
+Enter Account Number (e.g., ACC50001): Enter Withdrawal Amount ($): Success! Withdrawal processed successfully.
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW TRANSACTION HISTORY
+==================================================
+Enter Account Number (e.g., ACC50001): ===============================================================================
+                         TRANSACTION HISTORY FOR ACC50002
+===============================================================================
+Tx ID       Timestamp             Type             Amount ($)    Balance ($)
+-------------------------------------------------------------------------------
+TX90002     2026-06-25 05:27:30   Deposit              500.00         500.00  (Ref: Initial Deposit)
+TX90005     2026-06-25 05:27:30   Withdrawal           100.00         400.00
+===============================================================================
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  TRANSFER FUNDS
+==================================================
+Enter Source Account Number: Enter Destination Account Number: Enter Transfer Amount ($): Success! Transfer of $500.00 processed from ACC50003 to ACC50001.
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW TRANSACTION HISTORY
+==================================================
+Enter Account Number (e.g., ACC50001): ===============================================================================
+                         TRANSACTION HISTORY FOR ACC50003
+===============================================================================
+Tx ID       Timestamp             Type             Amount ($)    Balance ($)
+-------------------------------------------------------------------------------
+TX90003     2026-06-25 05:27:30   Deposit             2500.00        2500.00  (Ref: Initial Deposit)
+TX90006     2026-06-25 05:27:30   Transfer Out         500.00        2000.00  (Ref: ACC50001)
+===============================================================================
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+==================================================
+  VIEW TRANSACTION HISTORY
+==================================================
+Enter Account Number (e.g., ACC50001): ===============================================================================
+                         TRANSACTION HISTORY FOR ACC50001
+===============================================================================
+Tx ID       Timestamp             Type             Amount ($)    Balance ($)
+-------------------------------------------------------------------------------
+TX90001     2026-06-25 05:27:30   Deposit             1000.00        1000.00  (Ref: Initial Deposit)
+TX90004     2026-06-25 05:27:30   Deposit              250.50        1250.50
+TX90007     2026-06-25 05:27:30   Transfer In          500.00        1750.50  (Ref: ACC50003)
+===============================================================================
+
+==================================================
+           PREMIUM BANKING CONSOLE APP            
+==================================================
+ 1. Create New Customer
+ 2. Open New Account
+ 3. Perform Deposit
+ 4. Perform Withdrawal
+ 5. Perform Fund Transfer
+ 6. View Customer Portfolio
+ 7. View Account Balance & Details
+ 8. View Account Transaction History
+ 9. Exit
+==================================================
+Enter your choice (1-9): 
+Thank you for using Premium Banking Console App. Goodbye!
